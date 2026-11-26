@@ -1,22 +1,21 @@
 <!-- ================================================================
      GitHub profile README for @nand9lohot
-     Lives in the special repo:  github.com/nand9lohot/nand9lohot
      ================================================================ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1230,55:4338ca,100:f87171&height=230&section=header&text=Nandkishor%20Lohot&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Cloud%20%26%20AI%20Security%20%C2%B7%20Risk%20%26%20Governance%20%C2%B7%20Security%20Architecture&descSize=18&descAlignY=58&animation=fadeIn" alt="Nandkishor Lohot" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c1230,55:4338ca,100:f87171&height=230&section=header&text=Nandkishor%20Lohot&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Cloud%20and%20AI%20Security%20%C2%B7%20Risk%20and%20Governance%20%C2%B7%20Security%20Architecture&descSize=18&descAlignY=58&animation=fadeIn" alt="Nandkishor Lohot" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://infosecbytes.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A5B4FC&center=true&vCenter=true&width=760&lines=Securing+GenAI+and+agentic+AI+in+production;Cloud+%26+platform+risk%2C+guardrails+as+code;Detection+engineering+%E2%80%A2+DevSecOps+%E2%80%A2+Zero+Trust;Getting+quantum-ready+with+PQC+%26+crypto+agility" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=A5B4FC&center=true&vCenter=true&width=760&lines=Securing+GenAI+and+agentic+AI+in+production;Cloud+and+platform+risk%2C+guardrails+as+code;Detection+engineering+%E2%80%A2+DevSecOps+%E2%80%A2+Zero+Trust;Getting+quantum-ready+with+PQC+and+crypto+agility" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/nandkishorlohot"><img src="https://img.shields.io/badge/LinkedIn-nandkishorlohot-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://infosecbytes.io"><img src="https://img.shields.io/badge/Blog-infosecbytes.io-4338CA?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog" /></a>
-  <a href="https://nand9lohot.github.io"><img src="https://img.shields.io/badge/Portfolio-nand9lohot.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://nand9lohot.github.io"><img src="https://img.shields.io/badge/Portfolio-nand9lohot.github.io-111827?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:nand9lohot@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-F87171?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
